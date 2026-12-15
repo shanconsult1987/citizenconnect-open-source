@@ -1,5 +1,5 @@
 
-# CitizenConnect
+# CitizenConnect App
 
 CitizenConnect is a simple Python application that demonstrates
 how citizen service requests can be recorded and managed.
